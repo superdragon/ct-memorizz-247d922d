@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test Notebooks
+dev_test.ipynb
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+config.local.*
+*.secret
+
+# Examples folder (local testing only)
+src/memorizz/examples/
+
+# Bug reports
+.bug_tracking/
+
+# Build artifacts
+site/
+*.map
+
+# Local runtime toolchains (e.g., downloaded GraalPy binaries)
+.local/
+
+# Evaluation data (large JSON files)
+eval/longmemeval/data/
+eval/longmemeval/results/
+longmemeval_evaluation.log
+matrix_results*.txt
+
+# Node / Tauri build artifacts under apps/
+apps/**/node_modules/
+apps/**/dist/
+apps/**/src-tauri/target/
+
+# Local Claude Code settings (per-user overrides only; team settings.json may be committed)
+.claude/settings.local.json
+.claude/.cache/
+.claude/scheduled_tasks.lock
+**/.claude/scheduled_tasks.lock
+**/.claude/settings.local.json
